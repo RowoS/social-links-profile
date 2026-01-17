@@ -21,7 +21,7 @@ This is a solution to the [Social links profile challenge on Frontend Mentor](ht
 
 
 - Solution URL: [GitHub Repo](https://github.com/RowoS/social-links-profile)
-- Live Server URL: [Vercel App](https://qr-code1-orpin.vercel.app/)
+- Live Server URL: [Vercel App](https://social-links-profile-beta-seven.vercel.app/)
 
 
 ## Author
